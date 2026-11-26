@@ -11,7 +11,7 @@
   <img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40" /></a>&nbsp;&nbsp;
     <a href="mailto:ankittripathi.dev@gmail.com" target="_blank">
     <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" height="40" /></a>&nbsp;&nbsp;
-  <a href="https://x.com/ankitktripathi" target="_blank">
+  <a href="https://x.com/ankitkmtripathi" target="_blank">
     <img src="https://skillicons.dev/icons?i=twitter" alt="Twitter" height="40" /></a>&nbsp;&nbsp;
   <a href="https://instagram.com/ankittripathidev" target="_blank">
     <img src="https://skillicons.dev/icons?i=instagram" alt="Instagram" height="40" />
